@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porkely Farmers Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">Porkely<span>.</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#offerings">What We Raise</a>
+        <a href="#visit">Visit Us</a>
+        <a href="#contact" class="btn-nav">Get in Touch</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image: url('data/sheep.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Farm Fresh &bull; Ethically Raised</p>
+      <h1>Porkely<br />Farmers Market</h1>
+      <p class="hero-sub">Where the land is honest and the produce is real. Locally raised livestock, seasonal goods, and a community built around good food.</p>
+      <div class="hero-cta">
+        <a href="#offerings" class="btn-primary">Explore Our Farm</a>
+        <a href="#visit" class="btn-ghost">Find Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container trust-inner">
+      <div class="trust-item">
+        <span class="trust-num">100%</span>
+        <span class="trust-label">Free Range</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-num">No</span>
+        <span class="trust-label">Artificial Feed</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-num">Local</span>
+        <span class="trust-label">Community First</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-num">Fresh</span>
+        <span class="trust-label">Every Market Day</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-eyebrow">Our Story</p>
+        <h2>Rooted in the Land,<br />Built for the Table</h2>
+        <p>Porkely Farmers Market was founded on a simple belief: good food starts with good farming. We raise our animals with respect — open pastures, natural diets, and the time they need to thrive.</p>
+        <p>From our free-range pigs to our wool-bearing sheep, every animal on our farm has a role. We bring the results straight to you — no middlemen, no mystery.</p>
+        <a href="#offerings" class="btn-secondary">Meet Our Animals</a>
+      </div>
+      <div class="about-image-wrap">
+        <div class="about-image-accent"></div>
+        <img src="data/pig.jpg" alt="One of our farm pigs up close" class="about-image" />
+        <div class="about-badge">
+          <span>Est.</span>
+          <strong>2025</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERINGS -->
+  <section class="offerings" id="offerings">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Raise</p>
+        <h2>From Pasture to Market</h2>
+        <p class="section-sub">We raise a curated selection of livestock and produce, all managed with sustainable farming practices.</p>
+      </div>
+      <div class="offerings-grid">
+        <div class="offering-card">
+          <div class="offering-icon">&#127830;</div>
+          <h3>Heritage Pork</h3>
+          <p>Our pigs are heritage breed, slow-grown on open pasture. The result is rich, flavourful pork unlike anything from a supermarket shelf.</p>
+        </div>
+        <div class="offering-card">
+          <div class="offering-icon">&#129419;</div>
+          <h3>Lamb &amp; Wool</h3>
+          <p>Our sheep graze freely across lush paddocks. We produce premium lamb cuts as well as natural, unprocessed wool for local crafters.</p>
+        </div>
+        <div class="offering-card">
+          <div class="offering-icon">&#127807;</div>
+          <h3>Seasonal Produce</h3>
+          <p>Beyond livestock, we grow seasonal fruits and vegetables on site — whatever the land gives us, we share with our community.</p>
+        </div>
+        <div class="offering-card">
+          <div class="offering-icon">&#127858;</div>
+          <h3>Cured &amp; Prepared</h3>
+          <p>We also offer small-batch cured meats and farm-made pantry goods — crafted the old way, with time and care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL-WIDTH SHEEP FEATURE -->
+  <section class="feature-banner">
+    <div class="feature-bg" style="background-image: url('data/sheep.jpg');"></div>
+    <div class="feature-overlay"></div>
+    <div class="container feature-content">
+      <h2>"Farming is not just a job &mdash;<br />it&rsquo;s a way of caring for the world."</h2>
+      <p>Come visit the farm. See where your food comes from.</p>
+      <a href="#visit" class="btn-primary">Plan Your Visit</a>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="container visit-grid">
+      <div class="visit-image-wrap">
+        <img src="data/pig.jpg" alt="Farm pig looking through a gate" class="visit-image" />
+      </div>
+      <div class="visit-info">
+        <p class="section-eyebrow">Find Us</p>
+        <h2>Visit the Market</h2>
+        <p>We run an open farm market every week. Come see the animals, pick up fresh produce, and meet the people behind your food.</p>
+        <div class="visit-details">
+          <div class="visit-detail-row">
+            <span class="visit-icon">&#128337;</span>
+            <div>
+              <strong>Market Hours</strong>
+              <span>Saturday &amp; Sunday &mdash; 7:00 AM to 1:00 PM</span>
+            </div>
+          </div>
+          <div class="visit-detail-row">
+            <span class="visit-icon">&#128205;</span>
+            <div>
+              <strong>Location</strong>
+              <span>Porkely Farm, Coming Soon &mdash; Address to be announced</span>
+            </div>
+          </div>
+          <div class="visit-detail-row">
+            <span class="visit-icon">&#128222;</span>
+            <div>
+              <strong>Pre-orders &amp; Enquiries</strong>
+              <span>Contact us to reserve cuts or place bulk orders</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Contact</p>
+        <h2>Let&rsquo;s Talk Farm</h2>
+        <p class="section-sub">Whether you want to place an order, ask about bulk pricing, or just say hello &mdash; we&rsquo;re here.</p>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Bulk pork order / General enquiry..." />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you need..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-submit">Send Message</button>
+        <p class="form-success" id="form-success">Thanks! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">Porkely<span>.</span></a>
+        <p>Honest farming. Real food. Local community.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#offerings">What We Raise</a>
+        <a href="#visit">Visit Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <span>Follow the farm &mdash; coming soon</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Porkely Farmers Market. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky nav shadow on scroll
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('header nav');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // Contact form
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'block';
+      e.target.reset();
+      setTimeout(() => {
+        document.getElementById('form-success').style.display = 'none';
+      }, 4000);
+    }
+
+    // Fade-in on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.offering-card, .about-grid, .visit-grid, .trust-item').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
